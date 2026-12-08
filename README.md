@@ -1,8 +1,8 @@
 # Dracula+ / One Dark
 
-Yazi flavor with a [Dracula+](https://github.com/mbadolato/iTerm2-Color-Schemes) UI (neutral gray, bright colors) and [One Dark](https://github.com/zed-industries/zed/tree/main/assets/themes/one) syntax highlighting, ported from Zed's One Dark theme.
+Yazi's default UI in the [Dracula+](https://github.com/mbadolato/iTerm2-Color-Schemes) palette (neutral gray, bright colors), with [One Dark](https://github.com/zed-industries/zed/tree/main/assets/themes/one) syntax highlighting ported from Zed.
 
-- **UI:** Yazi's default dark theme, with every color pinned to a Dracula+ hex value instead of your terminal's ANSI palette. The status bar pills always have an explicit text color, so the mode label stays readable in any terminal (e.g. `NOR` is `#212121` on `#82AAFF`, 7.0:1).
+- **UI:** Yazi's default dark theme, recolored: every color pinned to a Dracula+ hex value instead of your terminal's ANSI palette. The status bar pills always have an explicit text color, so the mode label stays readable in any terminal (e.g. `NOR` is `#212121` on `#82AAFF`, 7.0:1).
 - **Syntax:** Zed's One Dark syntax colors mapped onto TextMate scopes, so code previews match the editor.
 
 ## 👀 Preview
